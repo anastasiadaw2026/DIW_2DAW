@@ -1,0 +1,117 @@
+:root {
+    --color_fondo: #68C0B2;
+}
+
+* {
+    margin: 0;
+    text-align: center;
+    font-family: "Funnel Sans", sans-serif;
+    list-style-type: none;   
+}
+
+.contenedor_grid {
+    display: grid;
+    grid-template-areas: "head head"
+                         "aside main1"
+                         "main2 main2"
+                         "footer footer";
+    grid-template-columns: 30% 70%;
+     
+}
+
+.header {
+    grid-area: head;
+    display: grid;
+    grid-template-rows: 30% 70%;
+    height: 100px;
+}
+
+.eslogan {
+    background-image: linear-gradient(to right, lightgreen, yellow);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenedor_header {
+    background-color: var(--color_fondo);
+    padding: 5px 0px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.contenedor_header img{
+    height: 100%;
+    border-radius: 100%;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+}
+
+nav div {
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu_idiomas {
+    visibility: hidden;
+    position: relative;
+    top: 28px;
+    left: 12px;
+    width: 130px;
+    display: flex;
+    flex-direction: column;
+    /* row-gap: 16px; */
+    background-color: white;
+    border: 3px var(--color_fondo) solid;
+    align-items: center;
+    justify-content: center;
+    /* padding: 16px 0px; */
+    z-index: 3;
+    border-radius: 5px;
+    align-self: center;
+}
+
+.idioma {
+    position: relative;
+    top: 94px;
+    right: 50px;
+}
+
+.idioma:hover .menu_idiomas {
+    visibility: visible;
+}
+
+.idioma img {
+    width: 1rem;
+}
+
+a:link {
+    color: black;
+    text-decoration: none;
+}
+
+a:visited {
+    color: black;
+    text-decoration: none;
+}
+
+.opcion_idioma {
+    padding: 8px 0px;
+}
+
+.opcion_idioma:hover {
+    background-color: var(--color_fondo);
+    width: 100%;
+    height: 100%;
+}
