@@ -4,6 +4,7 @@
 
 * {
     margin: 0;
+    padding: 0;
     text-align: center;
     font-family: "Funnel Sans", sans-serif;
     list-style-type: none;   
@@ -71,12 +72,10 @@ nav div {
     width: 130px;
     display: flex;
     flex-direction: column;
-    /* row-gap: 16px; */
     background-color: white;
     border: 3px var(--color_fondo) solid;
     align-items: center;
     justify-content: center;
-    /* padding: 16px 0px; */
     z-index: 3;
     border-radius: 5px;
     align-self: center;
@@ -129,6 +128,7 @@ nav div:hover {
     align-items: center;
     flex-direction: column;
     gap: 20px;
+    padding: 20px 0px;
 }
 
 .contendor_lugares {
@@ -146,7 +146,8 @@ nav div:hover {
 }
 
 .contendor_lugares h3 {
-    padding: 0;
+    font-size: 22px;
+    padding-bottom: 3px;
 }
 
 .contenedor_main1 {
@@ -155,6 +156,7 @@ nav div:hover {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding: 30px 0px;
 }
 
 .contenedor_main1_1 {
@@ -169,9 +171,10 @@ nav div:hover {
 
 .contenedor_promocion {
     display: grid;
-    justify-content: space-between;
+    justify-content: space-evenly;
     align-items: center;
     height: 100%;
+    width: 100%;
 }
 
 .contenedor_promocion p {
@@ -203,6 +206,8 @@ video {
     border-radius: 10px;
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .tabs {
@@ -211,7 +216,7 @@ video {
     width: 100%;
     justify-content: space-around;
     align-items: center;
-    height: 80px;
+    height: 60px;
 }
 
 .tab {
@@ -219,7 +224,6 @@ video {
     display: flex;
     align-items: center;
     padding: 10px 15px;
-    
 }
 
 .active {
@@ -235,17 +239,439 @@ video {
 }
 
 .formulario {
-    display: grid;
-    background-color: red;
-    grid-template-columns: repeat(4, 2fr), 1fr;
-    grid-template-rows: 1fr;
-    height: 80px;
+    height: 90px;
+    width: 95%;
+    display: flex;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
-    width: 100%;
+    gap: 10px;
 }
 
 .item_formulario {
     display: flex;
     flex-direction: column;
+    width: 100%;
 }
+
+.item_formulario input {
+    width: 100%;
+    border-radius: 5px;
+    border-width: 0px;
+    padding: 2px 0px;
+    text-align: left;
+}
+
+.item_formulario select {
+    width: 100%;
+    border-radius: 5px;
+    border-width: 0px;
+    padding: 2px 0px;
+}
+
+.item_formulario option {
+    text-align: left;
+}
+
+.boton_formulario {
+    padding: 10px 15px;
+    border-radius: 18px;
+    background-color: var(--color_fondo);
+}
+
+.contenedor_main2  {
+    grid-area: main2;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: end;
+    align-items: end;
+    background-image: url(multimedia/fondo_main.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.contenedor_main2 h2 {
+    width: 100%;
+    background-color: #68C0B2;
+    font-size: 28px;
+}
+
+.contenedor_main2_1 {
+    display: grid;
+    width: 65%;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 400px);
+    row-gap: 30px;
+    column-gap: 40px;
+    margin-right: 10px;
+    padding: 30px 0px;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tarjeta {
+    background-color: white;
+    border: lightgray 3px solid;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.contenido_tarjeta {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    justify-content: start;
+
+}
+
+.contenido_tarjeta h3{
+    font-size: 24px;
+    color: #68C0B2;
+}
+
+
+.detalles{
+    color: gray;
+    text-align: left;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+.oferta {
+    color: red;
+    font-weight: bold;
+}
+
+.flash {
+    font-weight: bolder;
+    text-align: right;
+}
+
+.precio_antiguo {
+    text-decoration: line-through;
+    color: lightgray;
+    text-align: right;
+}
+
+.precio_nuevo {
+    display: flex;
+    flex-direction: row;
+    background-color: #68C0B2;
+    justify-content: space-around;
+    align-items: center;
+    height: 40px;
+    width: 45%;
+    border-radius: 7px 0px 0px 0px;
+    align-self: end;
+    justify-self: end;
+    margin-top: auto;
+}
+
+.precio_nuevo button {
+    background-color: #68C0B2;
+    height: 100%;
+    border-width: 0;
+    border-left: white 1px solid;
+    text-align: right;
+}
+
+footer {
+    grid-area: footer;
+    padding-top: 20px;
+    width: 100%;
+    height: 40vh;
+    background-image: url(multimedia/fondo_cabecera.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 35vh 5vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor_footer {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: top;
+}
+
+footer img {
+    height: 50%;
+    border-radius: 50%;
+}
+
+.footer_bottom {
+    font-size: 12px;
+}
+
+.enlaces_footer ul{
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.enlaces_footer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.enlaces_footer a:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 1000px) and (max-width:1200px) {
+    nav {
+        gap: 5px;
+    }
+
+    video {
+        display: none;
+    }
+
+    .contenedor_main1_1{
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor_promocion {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .contenedor_main1_2{
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        height: 100%;
+    }
+
+    .tabs {
+        padding: 0;
+        flex-direction: column;
+        gap: 0;
+        height: 70%;
+    }
+
+    .formulario {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .tab {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    .contenedor_main2_1 {
+    width: 60%;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 400px);
+}
+} 
+
+@media (min-width: 800px) and (max-width:999px) {
+    .sidebar{
+        display: none;
+    }
+
+    video {
+        display: none;
+    }
+
+    .contenedor_grid {
+    grid-template-areas: "head head"
+                         "main1 main1"
+                         "main2 main2"
+                         "footer footer";
+     
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    .contenedor_main1 {
+        height: 80vh;
+    }
+
+    .contenedor_main1_1{
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor_promocion {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .contenedor_main1_2{
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        height: 100%;
+    }
+
+    .tabs {
+        padding: 0;
+        flex-direction: column;
+        gap: 0;
+        height: 70%;
+    }
+
+    .formulario {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .tab {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    .detalles{
+        display: none;
+    }
+
+    .oferta{
+        display: none;
+    }
+
+    .flash{
+        display: none;
+    }
+
+    .precio_antiguo{
+        display: none;
+    }
+
+    .contenedor_main2_1 {
+        width: 60%;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 200px);
+    }
+
+    .tarjeta img {
+        height: 100px;
+    }
+}
+
+@media (max-width: 799px) {
+    .sidebar{
+        display: none;
+    }
+
+    video {
+        display: none;
+    }
+
+    .gestion_reserva {
+        display: none;
+    }
+
+    .ayuda {
+        display: none;
+    }
+
+    .agencias {
+        display: none;
+    }
+
+    .idioma {
+        display: none;
+    }
+
+
+    .contenedor_grid {
+    grid-template-areas: "head head"
+                         "main1 main1"
+                         "main2 main2"
+                         "footer footer";
+     
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    .contenedor_main1 {
+        height: 80vh;
+    }
+
+    .contenedor_main1_1{
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor_promocion {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .contenedor_main1_2{
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        height: 100%;
+    }
+
+    .tabs {
+        padding: 0;
+        flex-direction: column;
+        gap: 0;
+        height: 70%;
+    }
+
+    .formulario {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .tab {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    .detalles{
+        display: none;
+    }
+
+    .oferta{
+        display: none;
+    }
+
+    .flash{
+        display: none;
+    }
+
+    .precio_antiguo{
+        display: none;
+    }
+
+    .contenedor_main2_1 {
+        width: 90%;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(6, 180px);
+    }
+
+    .tarjeta img {
+        height: 100px;
+    }
+}
+
+
