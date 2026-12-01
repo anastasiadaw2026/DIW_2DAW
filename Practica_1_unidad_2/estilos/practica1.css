@@ -609,7 +609,7 @@ footer img {
     }
 
     .contenedor_main1 {
-        height: 80vh;
+        height: 100vh;
     }
 
     .contenedor_main1_1{
@@ -664,13 +664,24 @@ footer img {
     }
 
     .contenedor_main2_1 {
-        width: 90%;
+        width: 95%;
+        margin: 0;
         grid-template-columns: 1fr;
         grid-template-rows: repeat(6, 180px);
     }
 
+    .contenedor_main2 {
+        justify-content: center;
+        align-items: center;
+    }
+
     .tarjeta img {
         height: 100px;
+    }
+
+    footer {
+        height: 60vh;
+        grid-template-rows: 55vh 5vh;
     }
 }
 
